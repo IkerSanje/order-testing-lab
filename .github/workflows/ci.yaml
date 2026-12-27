@@ -32,11 +32,8 @@ jobs:
           - name: Give execute permission to mvnw
             run: chmod +x mvnw
 
-          - name: Compile project
-            run: ./mvnw clean compile
-
-          - name: Run tests
-            run: ./mvnw clean test
+          - name: Compile and Run Test
+            run: ./mvnw clean verify
 
           - name: Upload test report
             if: always()
